@@ -7,6 +7,16 @@
 
 ## Steps
 
+### AUR (Recommended)
+
+    yay -S hypr-dashboard
+
+Then launch with:
+
+    hypr-dashboard
+
+### Manual
+
 1. Clone the repo:
 
    git clone https://github.com/ivanimmanuel-dev/Hypr-Dashboard.git
@@ -27,8 +37,7 @@
    hypr-dashboard
 
 ## No yay?
-If you don't have yay installed, the installer will skip glava and tty-clock 
-and print the manual install links. Install yay first:
+If you don't have yay installed, install it first:
 https://github.com/Jguer/yay
 
 Then re-run bash install.sh
